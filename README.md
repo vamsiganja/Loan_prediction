@@ -26,7 +26,7 @@ Logistic Regression / Random Forest Classifier
 Model Evaluation (Accuracy, Confusion Matrix, ROC Curve)
 📦 Installation
 Clone the repository:
-git clone https://github.com/kowsik-namadi/Loan_prediction.git
+git clone https://github.com/vamsiganja/Loan_prediction/tree/main
 cd Loan_prediction
 Create a virtual environment (optional but recommended):
 python -m venv venv source venv/bin/activate # On Windows: venv\Scripts\activate
